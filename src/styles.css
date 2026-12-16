@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, "Times New Roman", serif;
+
+  --color-paper: #f4efe6;
+  --color-sheet: #fbf8f2;
+  --color-ink: #1c1915;
+  --color-muted: #6e665c;
+  --color-line: #e3d9c8;
+  --color-chip: #efe8db;
+  --color-forest: #145c38;
+  --color-forest-soft: #e4f2ea;
+  --color-brick: #8d332c;
+  --color-brick-soft: #f8e9e6;
+
+  --shadow-sheet: 0 1px 0 rgb(28 25 21 / 0.05), 0 28px 50px -36px rgb(28 25 21 / 0.45);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.15rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    text-wrap: pretty;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: #d5eadc;
+    color: var(--color-ink);
+  }
+}
+
+.svg-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-root {
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .print-break {
+    break-after: page;
+  }
+}

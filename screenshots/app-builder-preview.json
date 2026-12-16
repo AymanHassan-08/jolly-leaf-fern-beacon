@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ready Desk — digital products you can sell",
+      "hasCanvas": false,
+      "bodyTextLen": 4320,
+      "bodyTextHash": "e10294ed8a6f4cd67fb3ea5520a45c524ae439913ee5300652d8a18be43a9705",
+      "bodyTextPrefix": "R Ready Desk Digital product studio 16 files ready · 4 need an a",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ready Desk — digital products you can sell",
+      "hasCanvas": false,
+      "bodyTextLen": 4320,
+      "bodyTextHash": "e10294ed8a6f4cd67fb3ea5520a45c524ae439913ee5300652d8a18be43a9705",
+      "bodyTextPrefix": "R Ready Desk Digital product studio 16 files ready · 4 need an a",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
